@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — AMX Solutions</title>
+  <meta name="description" content="Contact AMX Solutions in Calgary for app support, partnerships, and business inquiries.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AMX</span>
+        <span>AMX Solutions</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/contact" aria-current="page">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a class="btn btn-sm" href="/contact">Get in Touch</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" data-menu-toggle>
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div class="container mobile-nav" data-mobile-nav>
+      <a href="/">Home</a>
+      <a href="/about">About Us</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a class="btn btn-sm" href="/contact">Get in Touch</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Have a question about our apps, a business inquiry, or want to discuss a project? We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div>
+          <h2 style="margin-top:0">Company Information</h2>
+          <dl class="info-grid">
+            <div class="info-item"><dt>Company</dt><dd>AMX Solutions</dd></div>
+            <div class="info-item"><dt>Status</dt><dd>Registered business — Alberta, Canada</dd></div>
+            <div class="info-item"><dt>Address</dt><dd>Calgary, Alberta, Canada<br>T2P 1J9</dd></div>
+            <div class="info-item"><dt>Email</dt><dd><a href="mailto:info@amxsolutions.ca">info@amxsolutions.ca</a></dd></div>
+            <div class="info-item"><dt>Platform</dt><dd>Apple iOS — App Store Publisher</dd></div>
+          </dl>
+          <p style="color:#94a3b8;font-size:0.95rem">Business inquiries: For partnership opportunities, press inquiries, or enterprise licensing, please use the contact form or email us directly at <a href="mailto:info@amxsolutions.ca" style="color:#93c5fd">info@amxsolutions.ca</a>.</p>
+        </div>
+
+        <div>
+          <h2 style="margin-top:0">Send a Message</h2>
+          <form class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact">
+            <p class="hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+            <div class="form-row two">
+              <div>
+                <label for="name">Full Name <span class="req">*</span></label>
+                <input id="name" name="name" type="text" required placeholder="Jane Smith">
+              </div>
+              <div>
+                <label for="company">Company / Organization</label>
+                <input id="company" name="company" type="text" placeholder="Acme Corp">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input id="email" name="email" type="email" required placeholder="jane@example.com">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="subject">Subject <span class="req">*</span></label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a topic...</option>
+                  <option>General Inquiry</option>
+                  <option>Business Partnership</option>
+                  <option>App Support</option>
+                  <option>Press / Media</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="message">Message <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="5" required placeholder="Tell us how we can help..."></textarea>
+              </div>
+            </div>
+            <button class="btn" type="submit" style="width:100%">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><span class="brand-mark">AMX</span><span>AMX Solutions</span></div>
+          <p>A Calgary-based software company dedicated to publishing high-quality apps and games on the App Store.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <address class="not-italic">
+            <p>Calgary, Alberta, Canada</p>
+            <p>T2P 1J9</p>
+            <p><a href="mailto:info@amxsolutions.ca">info@amxsolutions.ca</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-copy">© 2026 AMX Solutions. All rights reserved. Calgary, Alberta, Canada.</div>
+    </div>
+  </footer>
+  <script src="/site.js"></script>
+</body>
+</html>
