@@ -4,3 +4,6 @@
 /privacypolicy   /privacy.html         200
 /privacy-policy  /privacy.html         301
 /privacy-policy.html /privacy.html     301
+/terms           /terms.html           200
+/termsofuse      /terms.html           200
+/terms-of-use    /terms.html           301
