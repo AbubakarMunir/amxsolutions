@@ -7,3 +7,15 @@
 /terms           /terms.html           200
 /termsofuse      /terms.html           200
 /terms-of-use    /terms.html           301
+/snookertrickshots                         /snookertrickshots/privacy.html  301
+/snookertrickshots/                        /snookertrickshots/privacy.html  301
+/snookertrickshots/privacy                 /snookertrickshots/privacy.html  200
+/snookertrickshots/privacypolicy           /snookertrickshots/privacy.html  200
+/snookertrickshots/privacy-policy          /snookertrickshots/privacy.html  301
+/snookertrickshots/terms                   /snookertrickshots/terms.html    200
+/snookertrickshots/termsofuse              /snookertrickshots/terms.html    200
+/snookertrickshots/terms-of-use            /snookertrickshots/terms.html    301
+/snookertrickshots/terms-of-service        /snookertrickshots/terms.html    301
+/snooker-trick-shots/privacy               /snookertrickshots/privacy.html  301
+/snooker-trick-shots/privacypolicy         /snookertrickshots/privacy.html  301
+/snooker-trick-shots/terms                 /snookertrickshots/terms.html    301
